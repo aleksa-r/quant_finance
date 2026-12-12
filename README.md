@@ -3,6 +3,7 @@
 [![CI](https://github.com/aleksa-r/quant_finance/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/quant_finance/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://spread-lab.streamlit.app)
 
 **Research and backtest mean-reverting spreads** (pairs of related prices such as Brent vs
 WTI crude, or a refiner's stock vs the crack spread) with checks that stop you from fooling
@@ -11,6 +12,8 @@ testing.
 
 It comes with **40 years of public-domain Brent and WTI prices** so everything runs offline,
 plus a web app, a CLI and a small Python API.
+
+**▶ Try it online, no installation: [spread-lab.streamlit.app](https://spread-lab.streamlit.app)**
 
 ![Web app](docs/app_screenshot.png)
 
