@@ -92,7 +92,8 @@ def half_life(spread: pd.Series) -> float:
     s = spread.dropna()
     lag, delta = s.shift(1).iloc[1:], s.diff().iloc[1:]
     b = np.polyfit(lag.to_numpy(), delta.to_numpy(), 1)[0]
-    return float(-np.log(2) / b) if b < 0 else float("inf")
+    # a slope within rounding error of zero means no mean reversion
+    return float(-np.log(2) / b) if b < -1e-9 else float("inf")
 
 
 @dataclass(frozen=True)
