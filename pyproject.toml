@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spreadlab"
+version = "1.0.0"
+description = "Research and backtest mean-reverting spreads (pairs, crack spreads, Brent-WTI) with honest out-of-sample checks."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aleksa Radosavčević", email = "aleksaradosavcevic@gmail.com" }]
+requires-python = ">=3.10"
+keywords = ["backtesting", "pairs-trading", "cointegration", "spread", "commodities", "quant"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "statsmodels>=0.14",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.36"]
+yahoo = ["yfinance>=0.2.40"]
+dev = ["pytest>=7", "ruff>=0.4", "streamlit>=1.36"]
+
+[project.scripts]
+spreadlab = "spreadlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"spreadlab.data" = ["*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
