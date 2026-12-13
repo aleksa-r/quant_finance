@@ -1,6 +1,6 @@
 # 🛢️ Spread Lab
 
-[![CI](https://github.com/aleksa-r/quant_finance/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/quant_finance/actions/workflows/ci.yml)
+[![CI](https://github.com/aleksa-r/spreadlab/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/spreadlab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://spread-lab.streamlit.app)
@@ -20,8 +20,8 @@ plus a web app, a CLI and a small Python API.
 ## Quick start
 
 ```bash
-git clone https://github.com/aleksa-r/quant_finance.git
-cd quant_finance
+git clone https://github.com/aleksa-r/spreadlab.git
+cd spreadlab
 pip install -e ".[app]"              # or: conda env create -f environment.yml
 streamlit run app/streamlit_app.py   # web app
 python examples/demo.py              # scripted tour -> demo_output/
